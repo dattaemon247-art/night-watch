@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: night-watch-api
+    runtime: docker
+    plan: starter
+    healthCheckPath: /health
+    envVars:
+      - key: PYTHONUNBUFFERED
+        value: "1"
